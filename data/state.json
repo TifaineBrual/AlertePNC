@@ -1815,7 +1815,7 @@
    "company": "Transavia France",
    "contract": "CDI",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-29",
    "location": "Orly",
    "title": "Chef de Projet Développement Offre Commerciale H/F",
    "url": "https://recrutement.transavia.com/fr/annonce/4648681-chef-de-projet-developpement-offre-commerciale-hf-94390-orly"
@@ -2108,7 +2108,7 @@
    "new_week": 52
   },
   "transavia": {
-   "count": 18,
+   "count": 19,
    "initialized": true,
    "last_ok": "2026-11-29",
    "new_week": 6
