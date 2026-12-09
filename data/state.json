@@ -506,7 +506,7 @@
    "company": "Groupe Air France (dont HOP!)",
    "contract": "CDI",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-09",
    "location": "Villeneuve le Roi et Roissy CDG",
    "title": "Mécanicienne/Mécanicien structure aéronautique (atelier) F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=23575&idOrigine=502&LCID=1036&offerReference=2026-23575"
@@ -605,7 +605,7 @@
    "company": "Groupe Air France (dont HOP!)",
    "contract": "CDI",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-09",
    "location": "ORLY",
    "title": "Technicienne/Technicien Planning Structure Maintenance Avion H/F",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=24147&idOrigine=502&LCID=1036&offerReference=2026-24147"
@@ -1136,7 +1136,7 @@
    "company": "Groupe Air France (dont HOP!)",
    "contract": "Convention de stage",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-11-02",
+   "last_seen": "2026-12-09",
    "location": "45 rue de Paris 95747 ROISSY CHARLES DE GAULLE CEDEX",
    "title": "Stage - Analyste Schéma Logistique Bagages F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=25712&idOrigine=502&LCID=1036&offerReference=2026-25712"
@@ -1248,6 +1248,15 @@
    "location": "45 rue de Paris 95747 ROISSY CHARLES DE GAULLE CEDEX",
    "title": "Technicienne/Technicien avion F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=25751&idOrigine=502&LCID=1036&offerReference=2026-25751"
+  },
+  "hop::2026-25752": {
+   "company": "Groupe Air France (dont HOP!)",
+   "contract": "CDI",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "location": "2 av du Maréchal Devaux, 94310 Orly",
+   "title": "Responsable Méthodes Equipements Moteur F/H",
+   "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=25752&idOrigine=502&LCID=1036&offerReference=2026-25752"
   },
   "hop::2026-25761": {
    "company": "Groupe Air France (dont HOP!)",
@@ -1568,7 +1577,7 @@
    "company": "Groupe Air France (dont HOP!)",
    "contract": "CDI",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "location": "45 rue de Paris 95747 ROISSY CHARLES DE GAULLE CEDEX",
    "title": "RECONVERSION - MAINTENANCE AÉRONAUTIQUE - PARCOURS CQPM",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=25876&idOrigine=502&LCID=1036&offerReference=2026-25876"
@@ -1743,6 +1752,15 @@
    "location": "Siège -45 rue de Paris 95747 ROISSY CHARLES DE GAULLE CEDEX",
    "title": "Stage-Stagiaire – Pilotage de la Prévention Partenaires & Amélioration de la Performance QHSE F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=25963&idOrigine=502&LCID=1036&offerReference=2026-25963"
+  },
+  "hop::2026-25967": {
+   "company": "Groupe Air France (dont HOP!)",
+   "contract": "CDI",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "location": "45 rue de Paris 95747 ROISSY CHARLES DE GAULLE CEDEX",
+   "title": "Chargée / Chargé de production - Expertise post-production F/H",
+   "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=25967&idOrigine=502&LCID=1036&offerReference=2026-25967"
   },
   "hop::2026-25972": {
    "company": "Groupe Air France (dont HOP!)",
@@ -2346,6 +2364,24 @@
    "location": "Orly",
    "title": "Responsable Projets et conduite du changement H/F",
    "url": "https://recrutement.transavia.com/fr/annonce/4725963-responsable-projets-et-conduite-du-changement-hf-94310-orly"
+  },
+  "transavia::4728905-125363329": {
+   "company": "Transavia France",
+   "contract": "CDI",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "location": "Orly",
+   "title": "Technicien Logistique – Pôle Escales H/F",
+   "url": "https://recrutement.transavia.com/fr/annonce/4728905-technicien-logistique-pole-escales-hf-94310-orly"
+  },
+  "transavia::4730121-146211063": {
+   "company": "Transavia France",
+   "contract": "CDI",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "location": "Orly",
+   "title": "Responsable SMS - DFEM H/F",
+   "url": "https://recrutement.transavia.com/fr/annonce/4730121-responsable-sms-dfem-hf-94390-orly"
   }
  },
  "sources": {
@@ -2425,13 +2461,13 @@
    "count": 20,
    "initialized": true,
    "last_ok": "2026-12-09",
-   "new_week": 4
+   "new_week": 6
   },
   "transavia": {
-   "count": 44,
+   "count": 43,
    "initialized": true,
    "last_ok": "2026-12-09",
-   "new_week": 1
+   "new_week": 3
   }
  },
  "version": 1,
