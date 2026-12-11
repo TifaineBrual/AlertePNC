@@ -738,6 +738,15 @@
    "title": "Stagiaire Analyste Performance & Data F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=24857&idOrigine=502&LCID=1036&offerReference=2026-24857"
   },
+  "hop::2026-24893": {
+   "company": "Groupe Air France (dont HOP!)",
+   "contract": "CDI",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "location": "CDG",
+   "title": "Performance Data Analyst F/H",
+   "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=24893&idOrigine=502&LCID=1036&offerReference=2026-24893"
+  },
   "hop::2026-24904": {
    "company": "Groupe Air France (dont HOP!)",
    "contract": "CDI",
@@ -1624,7 +1633,7 @@
    "company": "Groupe Air France (dont HOP!)",
    "contract": "CDI",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "location": "45 rue de Paris 95747 ROISSY CHARLES DE GAULLE CEDEX",
    "title": "Ingénieur(e) méthodes maintenance F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=25897&idOrigine=502&LCID=1036&offerReference=2026-25897"
@@ -1822,7 +1831,7 @@
    "company": "Groupe Air France (dont HOP!)",
    "contract": "Convention de stage",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "location": "ROISSY CHARLES DE GAULLE",
    "title": "Stage Nouveaux outils de préparation & Suivi des vols F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=25985&idOrigine=502&LCID=1036&offerReference=2026-25985"
@@ -1880,6 +1889,15 @@
    "location": "G1XL",
    "title": "STAGIAIRE Assistant(e) Conformité Douanière Cargo H/F",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26026&idOrigine=502&LCID=1036&offerReference=2026-26026"
+  },
+  "hop::2026-26036": {
+   "company": "Groupe Air France (dont HOP!)",
+   "contract": "CDI",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "location": "La Barigoude 5 avenue James Clerk Maxwell 31109 Toulouse Cedex 9",
+   "title": "Ingenieur(e) Cyber sécurité domaine Gestion des identités et des accès F/H",
+   "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26036&idOrigine=502&LCID=1036&offerReference=2026-26036"
   },
   "transavia::2606569-52370301": {
    "company": "Transavia France",
@@ -2544,7 +2562,7 @@
    "count": 20,
    "initialized": true,
    "last_ok": "2026-12-11",
-   "new_week": 11
+   "new_week": 13
   },
   "transavia": {
    "count": 44,
