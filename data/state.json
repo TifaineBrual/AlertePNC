@@ -1989,6 +1989,33 @@
    "title": "STAGE - Logistique Retour Dépannages Aéronautiques en Escale – Supply Chain & Data F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26075&idOrigine=502&LCID=1036&offerReference=2026-26075"
   },
+  "hop::2026-26077": {
+   "company": "Groupe Air France (dont HOP!)",
+   "contract": "Convention de stage",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "location": "Toulouse - La Barigoude",
+   "title": "STAGE - Ingénieur(e) Data Quality & IT Service Performance F/H",
+   "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26077&idOrigine=502&LCID=1036&offerReference=2026-26077"
+  },
+  "hop::2026-26078": {
+   "company": "Groupe Air France (dont HOP!)",
+   "contract": "Convention de stage",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "location": "Roissy Siège",
+   "title": "STAGE - IT Automation & Event Management F/H",
+   "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26078&idOrigine=502&LCID=1036&offerReference=2026-26078"
+  },
+  "hop::2026-26085": {
+   "company": "Groupe Air France (dont HOP!)",
+   "contract": "Convention de stage",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "location": "2 avenue Maréchal Devaux, 94310 Orly",
+   "title": "Stage - Analyse des coûts et de la compétitivité du moteur LEAP F/H",
+   "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26085&idOrigine=502&LCID=1036&offerReference=2026-26085"
+  },
   "transavia::2606569-52370301": {
    "company": "Transavia France",
    "contract": "CDI",
@@ -2591,6 +2618,15 @@
    "location": "Orly",
    "title": "Stage - Assistant Digital Marketing Analyst H/F",
    "url": "https://recrutement.transavia.com/fr/annonce/4738379-stage-assistant-digital-marketing-analyst-hf-94390-orly"
+  },
+  "transavia::4741901-50583709": {
+   "company": "Transavia France",
+   "contract": "Stage",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "location": "Orly",
+   "title": "Stage - ASSISTANT ACHETEUR ACHATS INDIRECTS H/F",
+   "url": "https://recrutement.transavia.com/fr/annonce/4741901-stage-assistant-acheteur-achats-indirects-hf-94390-orly"
   }
  },
  "sources": {
@@ -2673,13 +2709,13 @@
    "count": 20,
    "initialized": true,
    "last_ok": "2026-12-17",
-   "new_week": 23
+   "new_week": 26
   },
   "transavia": {
-   "count": 42,
+   "count": 43,
    "initialized": true,
    "last_ok": "2026-12-17",
-   "new_week": 6
+   "new_week": 7
   }
  },
  "version": 1,
