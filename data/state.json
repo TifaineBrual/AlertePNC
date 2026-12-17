@@ -508,7 +508,7 @@
    "company": "Groupe Air France (dont HOP!)",
    "contract": "CDI",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-17",
    "location": "Villeneuve Le Roi",
    "title": "Mécanicienne/Mécanicien maintenance équipements F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=23566&idOrigine=502&LCID=1036&offerReference=2026-23566"
@@ -1935,6 +1935,15 @@
    "title": "STAGIAIRE Assistant(e) Conformité Douanière Cargo H/F",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26026&idOrigine=502&LCID=1036&offerReference=2026-26026"
   },
+  "hop::2026-26032": {
+   "company": "Groupe Air France (dont HOP!)",
+   "contract": "CDI",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "location": "45 rue de Paris 95747 ROISSY CHARLES DE GAULLE CEDEX",
+   "title": "Acheteuse/Acheteur - Informatique & Télécoms F/H",
+   "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26032&idOrigine=502&LCID=1036&offerReference=2026-26032"
+  },
   "hop::2026-26036": {
    "company": "Groupe Air France (dont HOP!)",
    "contract": "CDI",
@@ -1943,6 +1952,15 @@
    "location": "La Barigoude 5 avenue James Clerk Maxwell 31109 Toulouse Cedex 9",
    "title": "Ingenieur(e) Cyber sécurité domaine Gestion des identités et des accès F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26036&idOrigine=502&LCID=1036&offerReference=2026-26036"
+  },
+  "hop::2026-26054": {
+   "company": "Groupe Air France (dont HOP!)",
+   "contract": "Convention de stage",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "location": "Bâtiment EOLE - 100 avenue Didier Daurat - 94290 Villeneuve-Le-Roi",
+   "title": "Stage Lean Projet & Investissement F/H",
+   "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26054&idOrigine=502&LCID=1036&offerReference=2026-26054"
   },
   "hop::2026-26055": {
    "company": "Groupe Air France (dont HOP!)",
@@ -1961,6 +1979,15 @@
    "location": "12 rue du Tarteret, 93290 Tremblay en France",
    "title": "STAGIAIRE - Chef de Projets Digitaux F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26069&idOrigine=502&LCID=1036&offerReference=2026-26069"
+  },
+  "hop::2026-26075": {
+   "company": "Groupe Air France (dont HOP!)",
+   "contract": "Convention de stage",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "location": "Centre de Maintenance Air France",
+   "title": "STAGE - Logistique Retour Dépannages Aéronautiques en Escale – Supply Chain & Data F/H",
+   "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26075&idOrigine=502&LCID=1036&offerReference=2026-26075"
   },
   "transavia::2606569-52370301": {
    "company": "Transavia France",
@@ -2646,10 +2673,10 @@
    "count": 20,
    "initialized": true,
    "last_ok": "2026-12-17",
-   "new_week": 20
+   "new_week": 23
   },
   "transavia": {
-   "count": 43,
+   "count": 42,
    "initialized": true,
    "last_ok": "2026-12-17",
    "new_week": 6
