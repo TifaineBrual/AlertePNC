@@ -2645,6 +2645,15 @@
    "location": "Orly",
    "title": "Stage - ASSISTANT ACHETEUR ACHATS INDIRECTS H/F",
    "url": "https://recrutement.transavia.com/fr/annonce/4741901-stage-assistant-acheteur-achats-indirects-hf-94390-orly"
+  },
+  "transavia::4745017-52369277": {
+   "company": "Transavia France",
+   "contract": "CDI",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "location": "Orly",
+   "title": "Ingénieur Sécurité des Vols - Enquêtes de sécurité F/H",
+   "url": "https://recrutement.transavia.com/fr/annonce/4745017-ingenieur-securite-des-vols-enquetes-de-securite-fh-94390-orly"
   }
  },
  "sources": {
@@ -2667,7 +2676,7 @@
    "count": 8,
    "initialized": true,
    "last_ok": "2026-12-21",
-   "new_week": 2
+   "new_week": 0
   },
   "aircorsica": {
    "count": 1,
@@ -2712,7 +2721,7 @@
    "count": 0,
    "initialized": true,
    "last_ok": "2026-12-21",
-   "new_week": 3
+   "new_week": 0
   },
   "frenchbee_ats": {
    "count": 3,
@@ -2727,15 +2736,15 @@
    "count": 20,
    "initialized": true,
    "last_ok": "2026-12-21",
-   "new_week": 28
+   "new_week": 0
   },
   "transavia": {
-   "count": 43,
+   "count": 44,
    "initialized": true,
    "last_ok": "2026-12-21",
-   "new_week": 7
+   "new_week": 0
   }
  },
  "version": 1,
- "weekly_sent": "2026-12-07"
+ "weekly_sent": "2026-12-21"
 }
