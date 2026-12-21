@@ -670,7 +670,7 @@
    "company": "Groupe Air France (dont HOP!)",
    "contract": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-21",
    "location": "",
    "title": "Stagiaire - Conception d'ateliers pédagogiques innovants RH & RSE F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=24331&idOrigine=502&LCID=1036&offerReference=2026-24331"
@@ -1818,6 +1818,15 @@
    "title": "Stage – Projet d'optimisation du dimensionnement des ressources F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=25943&idOrigine=502&LCID=1036&offerReference=2026-25943"
   },
+  "hop::2026-25946": {
+   "company": "Groupe Air France (dont HOP!)",
+   "contract": "CDI",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "location": "1 rue Frantz Joseph Strauss, 31700 Blagnac",
+   "title": "Auditeur Conformité TLS F/H",
+   "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=25946&idOrigine=502&LCID=1036&offerReference=2026-25946"
+  },
   "hop::2026-25949": {
    "company": "Groupe Air France (dont HOP!)",
    "contract": "Convention de stage",
@@ -1903,7 +1912,7 @@
    "company": "Groupe Air France (dont HOP!)",
    "contract": "CDI",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-21",
    "location": "HOP! Site de Lyon",
    "title": "HOP! Mécanicien Avion Maintenance en Ligne – Lyon (69) F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26005&idOrigine=502&LCID=1036&offerReference=2026-26005"
@@ -1961,6 +1970,15 @@
    "location": "La Barigoude 5 avenue James Clerk Maxwell 31109 Toulouse Cedex 9",
    "title": "Ingenieur(e) Cyber sécurité domaine Gestion des identités et des accès F/H",
    "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26036&idOrigine=502&LCID=1036&offerReference=2026-26036"
+  },
+  "hop::2026-26049": {
+   "company": "Groupe Air France (dont HOP!)",
+   "contract": "CDI",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "location": "Roissy CDG",
+   "title": "Contract Manager F/H",
+   "url": "https://recrutement.airfrance.com/Pages/Offre/detailoffre.aspx?idOffre=26049&idOrigine=502&LCID=1036&offerReference=2026-26049"
   },
   "hop::2026-26054": {
    "company": "Groupe Air France (dont HOP!)",
@@ -2736,10 +2754,10 @@
    "count": 20,
    "initialized": true,
    "last_ok": "2026-12-21",
-   "new_week": 0
+   "new_week": 2
   },
   "transavia": {
-   "count": 44,
+   "count": 42,
    "initialized": true,
    "last_ok": "2026-12-21",
    "new_week": 0
