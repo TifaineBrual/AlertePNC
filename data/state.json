@@ -2700,6 +2700,15 @@
    "location": "Orly",
    "title": "Ingénieur Sécurité des Vols - Enquêtes de sécurité F/H",
    "url": "https://recrutement.transavia.com/fr/annonce/4745017-ingenieur-securite-des-vols-enquetes-de-securite-fh-94390-orly"
+  },
+  "transavia::4753549-119601593": {
+   "company": "Transavia France",
+   "contract": "Stage",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "location": "Orly",
+   "title": "Stage – Ingénieur Environnement H/F",
+   "url": "https://recrutement.transavia.com/fr/annonce/4753549-stage-ingenieur-environnement-hf-94310-orly"
   }
  },
  "sources": {
@@ -2785,10 +2794,10 @@
    "new_week": 4
   },
   "transavia": {
-   "count": 40,
+   "count": 41,
    "initialized": true,
    "last_ok": "2026-12-29",
-   "new_week": 0
+   "new_week": 1
   }
  },
  "version": 1,
